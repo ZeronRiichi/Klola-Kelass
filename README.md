@@ -6,11 +6,11 @@ Project ini dibuat sebagai tugas mata pelajaran Informatika sekaligus latihan me
 
 ##Fitur
 
-- Total Nilai — Menghitung jumlah keseluruhan nilai siswa.
-- Rata-rata Nilai — Menghitung rata-rata nilai seluruh siswa.
-- Nilai Terbesar — Menampilkan nilai tertinggi dari seluruh siswa.
-- Nilai Terkecil — Menampilkan nilai terendah dari seluruh siswa.
-- Validasi Input — Memastikan jumlah siswa lebih dari 0 dan nilai berada dalam rentang 0–100.
+- Total Nilai: Menghitung jumlah keseluruhan nilai siswa.
+- Rata-rata Nilai: Menghitung rata-rata nilai seluruh siswa.
+- Nilai Terbesar: Menampilkan nilai tertinggi dari seluruh siswa.
+- Nilai Terkecil: Menampilkan nilai terendah dari seluruh siswa.
+- Validasi Input: Memastikan jumlah siswa lebih dari 0 dan nilai berada dalam rentang 0–100.
 
 ##Teknologi
 
