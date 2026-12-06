@@ -1,10 +1,10 @@
-Klola Kelass
+#Klola Kelass
 
 Klola Kelass adalah program berbasis CLI (Command Line Interface) sederhana yang dibuat menggunakan C++. Program ini digunakan untuk melakukan perhitungan nilai siswa dalam suatu kelas.
 
 Project ini dibuat sebagai tugas mata pelajaran Informatika sekaligus latihan menerapkan dasar-dasar pemrograman C++.
 
-✨ Fitur
+##Fitur
 
 - Total Nilai — Menghitung jumlah keseluruhan nilai siswa.
 - Rata-rata Nilai — Menghitung rata-rata nilai seluruh siswa.
@@ -12,13 +12,13 @@ Project ini dibuat sebagai tugas mata pelajaran Informatika sekaligus latihan me
 - Nilai Terkecil — Menampilkan nilai terendah dari seluruh siswa.
 - Validasi Input — Memastikan jumlah siswa lebih dari 0 dan nilai berada dalam rentang 0–100.
 
-🛠️ Teknologi
+##Teknologi
 
 - Bahasa pemrograman: C++
 - Library: "iostream"
 - Interface: Command Line Interface (CLI)
 
-📚 Konsep Pemrograman
+##Konsep Pemrograman
 
 Project ini menerapkan beberapa konsep dasar C++, yaitu:
 
@@ -30,32 +30,32 @@ Project ini menerapkan beberapa konsep dasar C++, yaitu:
 - Logical Operators
 - Boolean dan Character
 
-🚀 Cara Menjalankan
+##Cara Menjalankan
 
 1. Clone repository ini:
-   
+
+```bash
    git clone https://github.com/ZeronRiichi/Klola-Kelass.git
+```
 
 2. Masuk ke folder project:
-   
+
+```bash
    cd Klola-Kelass
+```
 
-3. Compile program menggunakan compiler C++:
-   
-   g++ main.cpp -o klola-kelass
+3. Compile program menggunakan compiler C++ yang kamu gunakan
 
-4. Jalankan program:
-   
-   ./klola-kelass
+4. Jalankan program
 
-⚠️ Catatan
+##Catatan
 
 - Program berjalan melalui terminal.
 - Nilai siswa dimasukkan secara manual setiap kali fitur dipilih.
 - Data tidak disimpan secara permanen.
 - Project ini masih menggunakan konsep dasar C++ sesuai materi pembelajaran di sekolah.
 
-👨‍💻 Author
+##Author
 
 Zeron Riichi (DG)
 
